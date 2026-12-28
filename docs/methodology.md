@@ -105,7 +105,7 @@ Under original unequal requests, short choices retain the marker and favor A, wh
 - recomputes synthetic winner reversals from stored per-choice loglikelihoods in traces and checks mechanism-demo labelling;
 - writes `reports/gate.json` with per-criterion `{id, description, threshold, observed, passed}`, kill criteria `{id, description, observed, triggered}`, `all_success_passed`, `kill_triggered`, and `gate_passed`.
 
-All report files are deterministic (sorted keys, no timestamps, rounded loglikelihoods, environment metadata limited to pinned versions/architecture). CI collects both offline and live jobs, runs live regeneration, asserts the gate passes, and verifies checked-in reports and gate freshness with `git diff --exit-code reports/`.
+All report files are deterministic (sorted keys, no timestamps, loglikelihoods rounded to 3 decimals for cross-CPU reproducibility, environment metadata limited to pinned versions/architecture). CI collects both offline and live jobs, runs live regeneration, asserts the gate passes, and verifies checked-in reports and gate freshness with `git diff --exit-code reports/`.
 
 ## Scope and limitations
 

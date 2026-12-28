@@ -41,8 +41,10 @@ ROOT = Path(__file__).resolve().parent.parent
 SYNTHETIC_SCORER_KIND = "deterministic_evidence_sensitive_synthetic"
 
 
-def _r6(value: float) -> float:
-    return round(float(value), 6)
+def _round_ll(value: float) -> float:
+    # Three decimals keep reports bit-identical across CPU vectorization differences
+    # in torch log_softmax while preserving the synthetic winner margins.
+    return round(float(value), 3)
 
 
 def _sha256_file(path: Path) -> str:
@@ -98,7 +100,7 @@ def _trace_record(
             len(trace.context_token_ids) - len(retained) if retained is not None else None
         ),
         **trace_evidence_fields(tokenizer, question, trace),
-        "loglikelihood": _r6(trace.loglikelihood),
+        "loglikelihood": _round_ll(trace.loglikelihood),
         "scorer": SYNTHETIC_SCORER_KIND,
         "oracle_retained_context_ids": layout.retained_context_ids,
         "oracle_input_token_ids": layout.input_ids,
@@ -262,11 +264,11 @@ def main() -> int:
                             "repaired_winner": rep_winner,
                             "reversed": orig_winner != rep_winner,
                             "original_loglikelihoods": {
-                                lab: _r6(tr.loglikelihood)
+                                lab: _round_ll(tr.loglikelihood)
                                 for lab, tr in zip(labels, original_traces)
                             },
                             "repaired_loglikelihoods": {
-                                lab: _r6(tr.loglikelihood)
+                                lab: _round_ll(tr.loglikelihood)
                                 for lab, tr in zip(labels, repaired_traces)
                             },
                             "claim_scope": "mechanism_demonstration_only",

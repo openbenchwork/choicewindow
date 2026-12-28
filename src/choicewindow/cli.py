@@ -47,7 +47,7 @@ def _trace_to_dict(
         "oracle_retained_context_ids": layout.retained_context_ids,
         "oracle_input_token_ids": layout.input_ids,
         "oracle_match": oracle_ok,
-        "loglikelihood": round(float(trace.loglikelihood), 6),
+        "loglikelihood": round(float(trace.loglikelihood), 3),
         **trace_evidence_fields(tokenizer, question, trace),
     }
 
