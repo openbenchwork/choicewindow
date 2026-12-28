@@ -114,7 +114,7 @@ def analyze_question(
                     else None
                 ),
                 "continuation_tokens": len(trace.continuation_token_ids),
-                "loglikelihood": trace.loglikelihood,
+                "loglikelihood": round(float(trace.loglikelihood), 3),
                 **trace_evidence_fields(tokenizer, question, trace),
             }
         )
