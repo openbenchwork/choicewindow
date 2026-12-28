@@ -1,0 +1,276 @@
+{
+  "environment": {
+    "architecture": "x86_64",
+    "lm-eval": "0.4.9.1",
+    "python": "3.11",
+    "tokenizers": "0.21.4",
+    "torch": "2.8.0+cpu",
+    "transformers": "4.55.4"
+  },
+  "evaluation": {
+    "detection": {
+      "fn": 0,
+      "fp": 0,
+      "real_backend_asymmetric_questions": 60,
+      "tn": 60,
+      "tp": 60
+    },
+    "harness_requests": 480,
+    "oracle": {
+      "continuation_token_mismatches": 0,
+      "definition": "Counts of independent retained-context token IDs: compare recorded real-HFLM retained context and full input IDs with an independently computed oracle layout for every request.",
+      "input_layout_mismatches": 0,
+      "mismatches": [],
+      "oracle_mismatches": 0,
+      "repair_oracle_mismatches": 0,
+      "requests_checked": 480,
+      "retained_context_mismatches": 0
+    },
+    "oracle_mismatches": 0,
+    "real_backend_asymmetric_questions": 60,
+    "repair": {
+      "changed_answer_choices": 0,
+      "changed_answers": 0,
+      "correct_refusals": 20,
+      "feasible_planned": 40,
+      "refused": 20,
+      "repair_harness_requests": 160,
+      "repair_oracle_mismatches": 0,
+      "unequal_detected": 60,
+      "verified": 40
+    },
+    "repair_harness_requests": 160,
+    "synthetic_disclaimer": "Synthetic evidence-sensitive scorer: deterministic mechanism demonstration only; not an empirical model or model-performance result.",
+    "synthetic_excluded_from_empirical_model_claims": true,
+    "synthetic_mechanism_demonstration_only": true,
+    "synthetic_winner_reversals": 40,
+    "total_harness_requests": 640
+  },
+  "fixtures": {
+    "category_counts": {
+      "equal_control": 60,
+      "unequal_feasible": 40,
+      "unequal_infeasible": 20
+    },
+    "cells": {
+      "byte_bpe/L32": {
+        "categories": {
+          "equal_control": 10,
+          "unequal_feasible": 7,
+          "unequal_infeasible": 3
+        },
+        "n_choices": 80,
+        "n_questions": 20
+      },
+      "byte_bpe/L40": {
+        "categories": {
+          "equal_control": 10,
+          "unequal_feasible": 7,
+          "unequal_infeasible": 3
+        },
+        "n_choices": 80,
+        "n_questions": 20
+      },
+      "byte_bpe/L48": {
+        "categories": {
+          "equal_control": 10,
+          "unequal_feasible": 6,
+          "unequal_infeasible": 4
+        },
+        "n_choices": 80,
+        "n_questions": 20
+      },
+      "wordlevel/L32": {
+        "categories": {
+          "equal_control": 10,
+          "unequal_feasible": 7,
+          "unequal_infeasible": 3
+        },
+        "n_choices": 80,
+        "n_questions": 20
+      },
+      "wordlevel/L40": {
+        "categories": {
+          "equal_control": 10,
+          "unequal_feasible": 7,
+          "unequal_infeasible": 3
+        },
+        "n_choices": 80,
+        "n_questions": 20
+      },
+      "wordlevel/L48": {
+        "categories": {
+          "equal_control": 10,
+          "unequal_feasible": 6,
+          "unequal_infeasible": 4
+        },
+        "n_choices": 80,
+        "n_questions": 20
+      }
+    },
+    "context_limits": [
+      32,
+      40,
+      48
+    ],
+    "four_choice_questions": 120,
+    "n_questions": 120,
+    "path": "fixtures/questions.jsonl",
+    "sha256": "3b29180b069afe53191a9c7cbcaa213da27bb4182ba8f6833a1cbc326e699a65",
+    "tokenizer_families": [
+      "byte_bpe",
+      "wordlevel"
+    ]
+  },
+  "limitations": [
+    "Fixtures are locally constructed controlled questions with declared evidence spans, not a benchmark dataset.",
+    "Model inference is a deterministic evidence-sensitive synthetic scorer, not a trained model; reversals demonstrate mechanism only and make no empirical model-performance claim.",
+    "The audit covers the pinned lm-eval v0.4.9.1 causal Hugging Face likelihood preparation path and two locally built tokenizer families."
+  ],
+  "project": "choicewindow",
+  "scope": {
+    "cpu_only": true,
+    "model_inference": "replaced by deterministic recording synthetic scorer inside real HFLM._model_call",
+    "model_weights_loaded": false,
+    "offline_runtime": true,
+    "paid_apis": false,
+    "secrets": false
+  },
+  "scorer_configs": [
+    {
+      "default_boost": 14.0,
+      "default_target_ids": [
+        267
+      ],
+      "disclaimer": "Synthetic evidence-sensitive scorer: deterministic mechanism demonstration only; not an empirical model or model-performance result.",
+      "evidence_boost": 6.0,
+      "evidence_target_ids": [
+        282
+      ],
+      "kind": "deterministic_evidence_sensitive_synthetic",
+      "marker_ids": [
+        322,
+        282
+      ],
+      "max_length": 32,
+      "tokenizer": "byte_bpe",
+      "vocab_size": 375
+    },
+    {
+      "default_boost": 14.0,
+      "default_target_ids": [
+        267
+      ],
+      "disclaimer": "Synthetic evidence-sensitive scorer: deterministic mechanism demonstration only; not an empirical model or model-performance result.",
+      "evidence_boost": 6.0,
+      "evidence_target_ids": [
+        282
+      ],
+      "kind": "deterministic_evidence_sensitive_synthetic",
+      "marker_ids": [
+        322,
+        282
+      ],
+      "max_length": 40,
+      "tokenizer": "byte_bpe",
+      "vocab_size": 375
+    },
+    {
+      "default_boost": 14.0,
+      "default_target_ids": [
+        267
+      ],
+      "disclaimer": "Synthetic evidence-sensitive scorer: deterministic mechanism demonstration only; not an empirical model or model-performance result.",
+      "evidence_boost": 6.0,
+      "evidence_target_ids": [
+        282
+      ],
+      "kind": "deterministic_evidence_sensitive_synthetic",
+      "marker_ids": [
+        322,
+        282
+      ],
+      "max_length": 48,
+      "tokenizer": "byte_bpe",
+      "vocab_size": 375
+    },
+    {
+      "default_boost": 14.0,
+      "default_target_ids": [
+        10
+      ],
+      "disclaimer": "Synthetic evidence-sensitive scorer: deterministic mechanism demonstration only; not an empirical model or model-performance result.",
+      "evidence_boost": 6.0,
+      "evidence_target_ids": [
+        4
+      ],
+      "kind": "deterministic_evidence_sensitive_synthetic",
+      "marker_ids": [
+        3,
+        4
+      ],
+      "max_length": 32,
+      "tokenizer": "wordlevel",
+      "vocab_size": 30
+    },
+    {
+      "default_boost": 14.0,
+      "default_target_ids": [
+        10
+      ],
+      "disclaimer": "Synthetic evidence-sensitive scorer: deterministic mechanism demonstration only; not an empirical model or model-performance result.",
+      "evidence_boost": 6.0,
+      "evidence_target_ids": [
+        4
+      ],
+      "kind": "deterministic_evidence_sensitive_synthetic",
+      "marker_ids": [
+        3,
+        4
+      ],
+      "max_length": 40,
+      "tokenizer": "wordlevel",
+      "vocab_size": 30
+    },
+    {
+      "default_boost": 14.0,
+      "default_target_ids": [
+        10
+      ],
+      "disclaimer": "Synthetic evidence-sensitive scorer: deterministic mechanism demonstration only; not an empirical model or model-performance result.",
+      "evidence_boost": 6.0,
+      "evidence_target_ids": [
+        4
+      ],
+      "kind": "deterministic_evidence_sensitive_synthetic",
+      "marker_ids": [
+        3,
+        4
+      ],
+      "max_length": 48,
+      "tokenizer": "wordlevel",
+      "vocab_size": 30
+    }
+  ],
+  "tokenizers": {
+    "byte_bpe": {
+      "backend_model": "BPE",
+      "decoder": "ByteLevel",
+      "description": "Local byte-level BPE with ByteLevel pre-tokenizer/decoder, trained on a fixed corpus.",
+      "display_name": "Byte-level BPE",
+      "pre_tokenizer": "ByteLevel",
+      "signature_sha256": "d5632b89e588dc987a2c0eaa6a293e22dbb0a565489b099491931a7a68f7df4c",
+      "vocab_size": 375
+    },
+    "wordlevel": {
+      "backend_model": "WordLevel",
+      "decoder": null,
+      "description": "Local tokenizers.WordLevel model with Whitespace pre-tokenizer.",
+      "display_name": "WordLevel (whitespace)",
+      "pre_tokenizer": "Whitespace",
+      "signature_sha256": "f897095802599539f8f5645fbe9039fb968168d7397307a4c0ad869c1e40bf49",
+      "vocab_size": 30
+    }
+  },
+  "version": "0.1.0"
+}

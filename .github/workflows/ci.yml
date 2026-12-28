@@ -1,0 +1,73 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  offline:
+    name: Offline units, lint, gate freshness, packaging
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.11.32"
+          enable-cache: true
+      - name: Install pinned Python
+        run: uv python install 3.11
+      - name: Sync locked environment
+        run: uv sync --locked
+      - name: Lint
+        run: uv run ruff check .
+      - name: Offline tests (excluding live HFLM tests)
+        run: uv run pytest -q -m "not live"
+      - name: Verify fixture regeneration is deterministic
+        run: |
+          uv run python experiments/generate_fixtures.py
+          git diff --exit-code fixtures/
+      - name: Recompute gate from checked-in reports
+        run: uv run python experiments/check_gate.py
+      - name: Verify checked-in reports/gate are fresh
+        run: git diff --exit-code reports/
+      - name: Build distribution
+        run: uv build
+
+  live:
+    name: Live pinned lm-eval likelihood path, full tests, gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.11.32"
+          enable-cache: true
+      - name: Install pinned Python
+        run: uv python install 3.11
+      - name: Sync locked environment
+        run: uv sync --locked
+      - name: Regenerate fixtures and reports from real pinned lm-eval path
+        run: |
+          mkdir -p .runtime
+          uv run python experiments/generate_fixtures.py
+          uv run python experiments/run_experiment.py
+          uv run python experiments/check_gate.py
+      - name: Assert gate passed
+        run: |
+          uv run python -c "import json; g=json.load(open('reports/gate.json')); assert g['gate_passed'] and g['all_success_passed'] and not g['kill_triggered'], g['criteria']"
+      - name: Verify checked-in reports are fresh
+        run: git diff --exit-code fixtures/ reports/
+      - name: Full test suite including live tests
+        run: uv run pytest -q
+      - name: Lint and build
+        run: |
+          uv run ruff check .
+          uv build

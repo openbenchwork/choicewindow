@@ -1,0 +1,160 @@
+{
+  "all_success_passed": true,
+  "criteria": [
+    {
+      "description": "Exercise 120 four-choice questions across two tokenizer families and three context limits, giving 480 real harness requests.",
+      "id": "S1",
+      "observed": {
+        "context_limits": [
+          32,
+          40,
+          48
+        ],
+        "harness_requests": 480,
+        "n_questions": 120,
+        "tokenizer_families": [
+          "byte_bpe",
+          "wordlevel"
+        ]
+      },
+      "passed": true,
+      "threshold": {
+        "harness_requests": 480
+      }
+    },
+    {
+      "description": "Match independently computed retained-context token IDs for all 480 requests.",
+      "id": "S2",
+      "observed": {
+        "oracle_mismatches": 0,
+        "repair_oracle_mismatches": 0
+      },
+      "passed": true,
+      "threshold": {
+        "oracle_mismatches": 0
+      }
+    },
+    {
+      "description": "Detect all 60 constructed unequal-context questions and flag none of the 60 equal-context controls.",
+      "id": "S3",
+      "observed": {
+        "fn": 0,
+        "fp": 0,
+        "real_backend_asymmetric_questions": 60,
+        "tn": 60,
+        "tp": 60
+      },
+      "passed": true,
+      "threshold": {
+        "fn": 0,
+        "fp": 0,
+        "tp": 60
+      }
+    },
+    {
+      "description": "Repair 40 feasible unequal-context questions with identical retained context across choices and unchanged continuation IDs. Refuse all 20 infeasible evidence-retention cases.",
+      "id": "S4",
+      "observed": {
+        "repair.changed_answer_choices": 0,
+        "repair.changed_answers": 0,
+        "repair.correct_refusals": 20,
+        "repair.feasible_planned": 40,
+        "repair.refused": 20,
+        "repair.verification_failures": {
+          "continuation_changed": 0,
+          "evidence_not_retained": 0,
+          "missing_repaired_traces": 0,
+          "nonidentical_retained_context": 0,
+          "not_full_repaired_context": 0,
+          "repair_oracle_mismatch": 0
+        },
+        "repair.verified": 40
+      },
+      "passed": true,
+      "threshold": {
+        "repair.changed_answers": 0,
+        "repair.correct_refusals": 20,
+        "repair.verified": 40
+      }
+    },
+    {
+      "description": "Demonstrate at least 12 choice-winner reversals using a declared deterministic evidence-sensitive synthetic scorer (mechanism demonstration only; excluded from empirical model-performance claims).",
+      "id": "S5",
+      "observed": {
+        "labelled_mechanism_demonstration": true,
+        "synthetic_disclaimer": "Synthetic evidence-sensitive scorer: deterministic mechanism demonstration only; not an empirical model or model-performance result.",
+        "synthetic_winner_reversals": 40
+      },
+      "passed": true,
+      "threshold": {
+        "labelled_mechanism_demonstration": true,
+        "synthetic_winner_reversals_min": 12
+      }
+    }
+  ],
+  "detection": {
+    "fn": 0,
+    "fp": 0,
+    "real_backend_asymmetric_questions": 60,
+    "tn": 60,
+    "tp": 60
+  },
+  "evidence_sources": {
+    "detection": "reports/detection.json",
+    "oracle_check": "reports/oracle_check.json",
+    "repair_plans": "reports/repair.json",
+    "summary": "reports/summary.json",
+    "synthetic_reversals": "reports/synthetic_reversals.json",
+    "traces": "reports/traces.jsonl"
+  },
+  "gate_passed": true,
+  "gate_version": 1,
+  "harness_requests": 480,
+  "kill_criteria": [
+    {
+      "description": "real_backend_asymmetric_questions == 0",
+      "id": "K1",
+      "observed": {
+        "real_backend_asymmetric_questions": 60
+      },
+      "triggered": false
+    },
+    {
+      "description": "any oracle_mismatches > 0",
+      "id": "K2",
+      "observed": {
+        "oracle_mismatches": 0
+      },
+      "triggered": false
+    },
+    {
+      "description": "any repair.changed_answers > 0",
+      "id": "K3",
+      "observed": {
+        "repair.changed_answers": 0
+      },
+      "triggered": false
+    },
+    {
+      "description": "failure to meet any success threshold (S1-S5)",
+      "id": "K4",
+      "observed": {
+        "failed_criteria": []
+      },
+      "triggered": false
+    }
+  ],
+  "kill_triggered": false,
+  "oracle_mismatches": 0,
+  "project": "choicewindow",
+  "real_backend_asymmetric_questions": 60,
+  "repair": {
+    "changed_answers": 0,
+    "correct_refusals": 20,
+    "feasible_planned": 40,
+    "refused": 20,
+    "verified": 40
+  },
+  "synthetic_note": "Synthetic winner reversals are mechanism demonstrations only and are excluded from empirical model-performance claims.",
+  "synthetic_winner_reversals": 40
+}

@@ -1,0 +1,10 @@
+{
+  "continuation_token_mismatches": 0,
+  "definition": "Counts of independent retained-context token IDs: compare recorded real-HFLM retained context and full input IDs with an independently computed oracle layout for every request.",
+  "input_layout_mismatches": 0,
+  "mismatches": [],
+  "oracle_mismatches": 0,
+  "repair_oracle_mismatches": 0,
+  "requests_checked": 480,
+  "retained_context_mismatches": 0
+}

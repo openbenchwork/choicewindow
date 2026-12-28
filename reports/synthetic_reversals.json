@@ -1,0 +1,850 @@
+{
+  "definition": "Winner is argmax synthetic loglikelihood over the four choices. Reversal compares original evaluation winner with repaired common-context evaluation winner.",
+  "disclaimer": "Synthetic evidence-sensitive scorer: deterministic mechanism demonstration only; not an empirical model or model-performance result.",
+  "excluded_from_empirical_model_claims": true,
+  "mechanism_demonstration_only": true,
+  "questions": [
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 32,
+      "original_loglikelihoods": {
+        "A": -0.655992,
+        "B": -13.311983,
+        "C": -19.967976,
+        "D": -0.001555
+      },
+      "original_winner": "D",
+      "question_id": "byte_bpe-L32-uf-01",
+      "repaired_loglikelihoods": {
+        "A": -0.655992,
+        "B": -13.311983,
+        "C": -19.967976,
+        "D": -33.279957
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "byte_bpe"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 32,
+      "original_loglikelihoods": {
+        "A": -0.655992,
+        "B": -13.311983,
+        "C": -42.000931,
+        "D": -0.001555
+      },
+      "original_winner": "D",
+      "question_id": "byte_bpe-L32-uf-02",
+      "repaired_loglikelihoods": {
+        "A": -0.655992,
+        "B": -13.311983,
+        "C": -19.967976,
+        "D": -33.279957
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "byte_bpe"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 32,
+      "original_loglikelihoods": {
+        "A": -0.655992,
+        "B": -28.000622,
+        "C": -42.000931,
+        "D": -0.001555
+      },
+      "original_winner": "D",
+      "question_id": "byte_bpe-L32-uf-03",
+      "repaired_loglikelihoods": {
+        "A": -0.655992,
+        "B": -13.311983,
+        "C": -19.967976,
+        "D": -33.279957
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "byte_bpe"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 32,
+      "original_loglikelihoods": {
+        "A": -0.655992,
+        "B": -13.311983,
+        "C": -19.967976,
+        "D": -0.001555
+      },
+      "original_winner": "D",
+      "question_id": "byte_bpe-L32-uf-04",
+      "repaired_loglikelihoods": {
+        "A": -0.655992,
+        "B": -13.311983,
+        "C": -19.967976,
+        "D": -33.279957
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "byte_bpe"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 32,
+      "original_loglikelihoods": {
+        "A": -0.655992,
+        "B": -13.311983,
+        "C": -42.000931,
+        "D": -0.001555
+      },
+      "original_winner": "D",
+      "question_id": "byte_bpe-L32-uf-05",
+      "repaired_loglikelihoods": {
+        "A": -0.655992,
+        "B": -13.311983,
+        "C": -19.967976,
+        "D": -33.279957
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "byte_bpe"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 32,
+      "original_loglikelihoods": {
+        "A": -0.655992,
+        "B": -28.000622,
+        "C": -42.000931,
+        "D": -0.001555
+      },
+      "original_winner": "D",
+      "question_id": "byte_bpe-L32-uf-06",
+      "repaired_loglikelihoods": {
+        "A": -0.655992,
+        "B": -13.311983,
+        "C": -19.967976,
+        "D": -33.279957
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "byte_bpe"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 32,
+      "original_loglikelihoods": {
+        "A": -0.655992,
+        "B": -13.311983,
+        "C": -19.967976,
+        "D": -0.001555
+      },
+      "original_winner": "D",
+      "question_id": "byte_bpe-L32-uf-07",
+      "repaired_loglikelihoods": {
+        "A": -0.655992,
+        "B": -13.311983,
+        "C": -19.967976,
+        "D": -33.279957
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "byte_bpe"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 40,
+      "original_loglikelihoods": {
+        "A": -0.655992,
+        "B": -13.311983,
+        "C": -19.967976,
+        "D": -0.001555
+      },
+      "original_winner": "D",
+      "question_id": "byte_bpe-L40-uf-01",
+      "repaired_loglikelihoods": {
+        "A": -0.655992,
+        "B": -13.311983,
+        "C": -19.967976,
+        "D": -33.279957
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "byte_bpe"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 40,
+      "original_loglikelihoods": {
+        "A": -0.655992,
+        "B": -13.311983,
+        "C": -42.000931,
+        "D": -0.001555
+      },
+      "original_winner": "D",
+      "question_id": "byte_bpe-L40-uf-02",
+      "repaired_loglikelihoods": {
+        "A": -0.655992,
+        "B": -13.311983,
+        "C": -19.967976,
+        "D": -33.279957
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "byte_bpe"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 40,
+      "original_loglikelihoods": {
+        "A": -0.655992,
+        "B": -28.000622,
+        "C": -42.000931,
+        "D": -0.001555
+      },
+      "original_winner": "D",
+      "question_id": "byte_bpe-L40-uf-03",
+      "repaired_loglikelihoods": {
+        "A": -0.655992,
+        "B": -13.311983,
+        "C": -19.967976,
+        "D": -33.279957
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "byte_bpe"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 40,
+      "original_loglikelihoods": {
+        "A": -0.655992,
+        "B": -13.311983,
+        "C": -19.967976,
+        "D": -0.001555
+      },
+      "original_winner": "D",
+      "question_id": "byte_bpe-L40-uf-04",
+      "repaired_loglikelihoods": {
+        "A": -0.655992,
+        "B": -13.311983,
+        "C": -19.967976,
+        "D": -33.279957
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "byte_bpe"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 40,
+      "original_loglikelihoods": {
+        "A": -0.655992,
+        "B": -13.311983,
+        "C": -42.000931,
+        "D": -0.001555
+      },
+      "original_winner": "D",
+      "question_id": "byte_bpe-L40-uf-05",
+      "repaired_loglikelihoods": {
+        "A": -0.655992,
+        "B": -13.311983,
+        "C": -19.967976,
+        "D": -33.279957
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "byte_bpe"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 40,
+      "original_loglikelihoods": {
+        "A": -0.655992,
+        "B": -28.000622,
+        "C": -42.000931,
+        "D": -0.001555
+      },
+      "original_winner": "D",
+      "question_id": "byte_bpe-L40-uf-06",
+      "repaired_loglikelihoods": {
+        "A": -0.655992,
+        "B": -13.311983,
+        "C": -19.967976,
+        "D": -33.279957
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "byte_bpe"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 40,
+      "original_loglikelihoods": {
+        "A": -0.655992,
+        "B": -13.311983,
+        "C": -19.967976,
+        "D": -0.001555
+      },
+      "original_winner": "D",
+      "question_id": "byte_bpe-L40-uf-07",
+      "repaired_loglikelihoods": {
+        "A": -0.655992,
+        "B": -13.311983,
+        "C": -19.967976,
+        "D": -33.279957
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "byte_bpe"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 48,
+      "original_loglikelihoods": {
+        "A": -0.655992,
+        "B": -13.311983,
+        "C": -19.967976,
+        "D": -0.001555
+      },
+      "original_winner": "D",
+      "question_id": "byte_bpe-L48-uf-01",
+      "repaired_loglikelihoods": {
+        "A": -0.655992,
+        "B": -13.311983,
+        "C": -19.967976,
+        "D": -33.279957
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "byte_bpe"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 48,
+      "original_loglikelihoods": {
+        "A": -0.655992,
+        "B": -13.311983,
+        "C": -42.000931,
+        "D": -0.001555
+      },
+      "original_winner": "D",
+      "question_id": "byte_bpe-L48-uf-02",
+      "repaired_loglikelihoods": {
+        "A": -0.655992,
+        "B": -13.311983,
+        "C": -19.967976,
+        "D": -33.279957
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "byte_bpe"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 48,
+      "original_loglikelihoods": {
+        "A": -0.655992,
+        "B": -28.000622,
+        "C": -42.000931,
+        "D": -0.001555
+      },
+      "original_winner": "D",
+      "question_id": "byte_bpe-L48-uf-03",
+      "repaired_loglikelihoods": {
+        "A": -0.655992,
+        "B": -13.311983,
+        "C": -19.967976,
+        "D": -33.279957
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "byte_bpe"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 48,
+      "original_loglikelihoods": {
+        "A": -0.655992,
+        "B": -13.311983,
+        "C": -19.967976,
+        "D": -0.001555
+      },
+      "original_winner": "D",
+      "question_id": "byte_bpe-L48-uf-04",
+      "repaired_loglikelihoods": {
+        "A": -0.655992,
+        "B": -13.311983,
+        "C": -19.967976,
+        "D": -33.279957
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "byte_bpe"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 48,
+      "original_loglikelihoods": {
+        "A": -0.655992,
+        "B": -13.311983,
+        "C": -42.000931,
+        "D": -0.001555
+      },
+      "original_winner": "D",
+      "question_id": "byte_bpe-L48-uf-05",
+      "repaired_loglikelihoods": {
+        "A": -0.655992,
+        "B": -13.311983,
+        "C": -19.967976,
+        "D": -33.279957
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "byte_bpe"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 48,
+      "original_loglikelihoods": {
+        "A": -0.655992,
+        "B": -28.000622,
+        "C": -42.000931,
+        "D": -0.001555
+      },
+      "original_winner": "D",
+      "question_id": "byte_bpe-L48-uf-06",
+      "repaired_loglikelihoods": {
+        "A": -0.655992,
+        "B": -13.311983,
+        "C": -19.967976,
+        "D": -33.279957
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "byte_bpe"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 32,
+      "original_loglikelihoods": {
+        "A": -0.069418,
+        "B": -12.138835,
+        "C": -18.208252,
+        "D": -0.000121
+      },
+      "original_winner": "D",
+      "question_id": "wordlevel-L32-uf-01",
+      "repaired_loglikelihoods": {
+        "A": -0.069418,
+        "B": -12.138835,
+        "C": -18.208252,
+        "D": -30.347088
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "wordlevel"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 32,
+      "original_loglikelihoods": {
+        "A": -0.069418,
+        "B": -12.138835,
+        "C": -42.000072,
+        "D": -0.000121
+      },
+      "original_winner": "D",
+      "question_id": "wordlevel-L32-uf-02",
+      "repaired_loglikelihoods": {
+        "A": -0.069418,
+        "B": -12.138835,
+        "C": -18.208252,
+        "D": -30.347088
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "wordlevel"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 32,
+      "original_loglikelihoods": {
+        "A": -0.069418,
+        "B": -28.000048,
+        "C": -42.000072,
+        "D": -0.000121
+      },
+      "original_winner": "D",
+      "question_id": "wordlevel-L32-uf-03",
+      "repaired_loglikelihoods": {
+        "A": -0.069418,
+        "B": -12.138835,
+        "C": -18.208252,
+        "D": -30.347088
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "wordlevel"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 32,
+      "original_loglikelihoods": {
+        "A": -0.069418,
+        "B": -12.138835,
+        "C": -18.208252,
+        "D": -0.000121
+      },
+      "original_winner": "D",
+      "question_id": "wordlevel-L32-uf-04",
+      "repaired_loglikelihoods": {
+        "A": -0.069418,
+        "B": -12.138835,
+        "C": -18.208252,
+        "D": -30.347088
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "wordlevel"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 32,
+      "original_loglikelihoods": {
+        "A": -0.069418,
+        "B": -12.138835,
+        "C": -42.000072,
+        "D": -0.000121
+      },
+      "original_winner": "D",
+      "question_id": "wordlevel-L32-uf-05",
+      "repaired_loglikelihoods": {
+        "A": -0.069418,
+        "B": -12.138835,
+        "C": -18.208252,
+        "D": -30.347088
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "wordlevel"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 32,
+      "original_loglikelihoods": {
+        "A": -0.069418,
+        "B": -28.000048,
+        "C": -42.000072,
+        "D": -0.000121
+      },
+      "original_winner": "D",
+      "question_id": "wordlevel-L32-uf-06",
+      "repaired_loglikelihoods": {
+        "A": -0.069418,
+        "B": -12.138835,
+        "C": -18.208252,
+        "D": -30.347088
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "wordlevel"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 32,
+      "original_loglikelihoods": {
+        "A": -0.069418,
+        "B": -12.138835,
+        "C": -18.208252,
+        "D": -0.000121
+      },
+      "original_winner": "D",
+      "question_id": "wordlevel-L32-uf-07",
+      "repaired_loglikelihoods": {
+        "A": -0.069418,
+        "B": -12.138835,
+        "C": -18.208252,
+        "D": -30.347088
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "wordlevel"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 40,
+      "original_loglikelihoods": {
+        "A": -0.069418,
+        "B": -12.138835,
+        "C": -18.208252,
+        "D": -0.000121
+      },
+      "original_winner": "D",
+      "question_id": "wordlevel-L40-uf-01",
+      "repaired_loglikelihoods": {
+        "A": -0.069418,
+        "B": -12.138835,
+        "C": -18.208252,
+        "D": -30.347088
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "wordlevel"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 40,
+      "original_loglikelihoods": {
+        "A": -0.069418,
+        "B": -12.138835,
+        "C": -42.000072,
+        "D": -0.000121
+      },
+      "original_winner": "D",
+      "question_id": "wordlevel-L40-uf-02",
+      "repaired_loglikelihoods": {
+        "A": -0.069418,
+        "B": -12.138835,
+        "C": -18.208252,
+        "D": -30.347088
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "wordlevel"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 40,
+      "original_loglikelihoods": {
+        "A": -0.069418,
+        "B": -28.000048,
+        "C": -42.000072,
+        "D": -0.000121
+      },
+      "original_winner": "D",
+      "question_id": "wordlevel-L40-uf-03",
+      "repaired_loglikelihoods": {
+        "A": -0.069418,
+        "B": -12.138835,
+        "C": -18.208252,
+        "D": -30.347088
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "wordlevel"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 40,
+      "original_loglikelihoods": {
+        "A": -0.069418,
+        "B": -12.138835,
+        "C": -18.208252,
+        "D": -0.000121
+      },
+      "original_winner": "D",
+      "question_id": "wordlevel-L40-uf-04",
+      "repaired_loglikelihoods": {
+        "A": -0.069418,
+        "B": -12.138835,
+        "C": -18.208252,
+        "D": -30.347088
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "wordlevel"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 40,
+      "original_loglikelihoods": {
+        "A": -0.069418,
+        "B": -12.138835,
+        "C": -42.000072,
+        "D": -0.000121
+      },
+      "original_winner": "D",
+      "question_id": "wordlevel-L40-uf-05",
+      "repaired_loglikelihoods": {
+        "A": -0.069418,
+        "B": -12.138835,
+        "C": -18.208252,
+        "D": -30.347088
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "wordlevel"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 40,
+      "original_loglikelihoods": {
+        "A": -0.069418,
+        "B": -28.000048,
+        "C": -42.000072,
+        "D": -0.000121
+      },
+      "original_winner": "D",
+      "question_id": "wordlevel-L40-uf-06",
+      "repaired_loglikelihoods": {
+        "A": -0.069418,
+        "B": -12.138835,
+        "C": -18.208252,
+        "D": -30.347088
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "wordlevel"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 40,
+      "original_loglikelihoods": {
+        "A": -0.069418,
+        "B": -12.138835,
+        "C": -18.208252,
+        "D": -0.000121
+      },
+      "original_winner": "D",
+      "question_id": "wordlevel-L40-uf-07",
+      "repaired_loglikelihoods": {
+        "A": -0.069418,
+        "B": -12.138835,
+        "C": -18.208252,
+        "D": -30.347088
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "wordlevel"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 48,
+      "original_loglikelihoods": {
+        "A": -0.069418,
+        "B": -12.138835,
+        "C": -18.208252,
+        "D": -0.000121
+      },
+      "original_winner": "D",
+      "question_id": "wordlevel-L48-uf-01",
+      "repaired_loglikelihoods": {
+        "A": -0.069418,
+        "B": -12.138835,
+        "C": -18.208252,
+        "D": -30.347088
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "wordlevel"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 48,
+      "original_loglikelihoods": {
+        "A": -0.069418,
+        "B": -12.138835,
+        "C": -42.000072,
+        "D": -0.000121
+      },
+      "original_winner": "D",
+      "question_id": "wordlevel-L48-uf-02",
+      "repaired_loglikelihoods": {
+        "A": -0.069418,
+        "B": -12.138835,
+        "C": -18.208252,
+        "D": -30.347088
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "wordlevel"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 48,
+      "original_loglikelihoods": {
+        "A": -0.069418,
+        "B": -28.000048,
+        "C": -42.000072,
+        "D": -0.000121
+      },
+      "original_winner": "D",
+      "question_id": "wordlevel-L48-uf-03",
+      "repaired_loglikelihoods": {
+        "A": -0.069418,
+        "B": -12.138835,
+        "C": -18.208252,
+        "D": -30.347088
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "wordlevel"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 48,
+      "original_loglikelihoods": {
+        "A": -0.069418,
+        "B": -12.138835,
+        "C": -18.208252,
+        "D": -0.000121
+      },
+      "original_winner": "D",
+      "question_id": "wordlevel-L48-uf-04",
+      "repaired_loglikelihoods": {
+        "A": -0.069418,
+        "B": -12.138835,
+        "C": -18.208252,
+        "D": -30.347088
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "wordlevel"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 48,
+      "original_loglikelihoods": {
+        "A": -0.069418,
+        "B": -12.138835,
+        "C": -42.000072,
+        "D": -0.000121
+      },
+      "original_winner": "D",
+      "question_id": "wordlevel-L48-uf-05",
+      "repaired_loglikelihoods": {
+        "A": -0.069418,
+        "B": -12.138835,
+        "C": -18.208252,
+        "D": -30.347088
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "wordlevel"
+    },
+    {
+      "claim_scope": "mechanism_demonstration_only",
+      "max_length": 48,
+      "original_loglikelihoods": {
+        "A": -0.069418,
+        "B": -28.000048,
+        "C": -42.000072,
+        "D": -0.000121
+      },
+      "original_winner": "D",
+      "question_id": "wordlevel-L48-uf-06",
+      "repaired_loglikelihoods": {
+        "A": -0.069418,
+        "B": -12.138835,
+        "C": -18.208252,
+        "D": -30.347088
+      },
+      "repaired_winner": "A",
+      "reversed": true,
+      "tokenizer": "wordlevel"
+    }
+  ],
+  "scorer_kind": "deterministic_evidence_sensitive_synthetic",
+  "synthetic_winner_reversals": 40
+}

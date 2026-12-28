@@ -1,0 +1,2546 @@
+{
+  "plans": [
+    {
+      "allowed_context_tokens": 28,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 32,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "byte_bpe-L32-uf-01",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "byte_bpe",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          30,
+          30,
+          30,
+          28
+        ],
+        "question_id": "byte_bpe-L32-uf-01",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 28,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 32,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "byte_bpe-L32-uf-02",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "byte_bpe",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          31,
+          31,
+          30,
+          28
+        ],
+        "question_id": "byte_bpe-L32-uf-02",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 28,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 32,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "byte_bpe-L32-uf-03",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "byte_bpe",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          32,
+          31,
+          30,
+          28
+        ],
+        "question_id": "byte_bpe-L32-uf-03",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 28,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 32,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "byte_bpe-L32-uf-04",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "byte_bpe",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          30,
+          30,
+          30,
+          28
+        ],
+        "question_id": "byte_bpe-L32-uf-04",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 28,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 32,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "byte_bpe-L32-uf-05",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "byte_bpe",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          31,
+          31,
+          30,
+          28
+        ],
+        "question_id": "byte_bpe-L32-uf-05",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 28,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 32,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "byte_bpe-L32-uf-06",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "byte_bpe",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          32,
+          31,
+          30,
+          28
+        ],
+        "question_id": "byte_bpe-L32-uf-06",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 28,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 32,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "byte_bpe-L32-uf-07",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "byte_bpe",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          30,
+          30,
+          30,
+          28
+        ],
+        "question_id": "byte_bpe-L32-uf-07",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 28,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "evidence_span_texts": [
+          "witness amber sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south"
+        ]
+      },
+      "fixture_category": "unequal_infeasible",
+      "max_continuation_tokens": 5,
+      "max_length": 32,
+      "minimal_context_tokens": 30,
+      "n_evidence_spans": 1,
+      "plan_feasible": false,
+      "question_id": "byte_bpe-L32-ui-01",
+      "refusal_correct": true,
+      "refusal_reason": "evidence_cannot_fit: minimal common context with declared evidence needs 30 tokens, but longest continuation (5 tokens) leaves 28 context tokens at max_length=32",
+      "repaired_context": null,
+      "repaired_evidence_spans": [],
+      "tokenizer": "byte_bpe",
+      "verification": null
+    },
+    {
+      "allowed_context_tokens": 28,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "evidence_span_texts": [
+          "witness amber west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow"
+        ]
+      },
+      "fixture_category": "unequal_infeasible",
+      "max_continuation_tokens": 5,
+      "max_length": 32,
+      "minimal_context_tokens": 30,
+      "n_evidence_spans": 1,
+      "plan_feasible": false,
+      "question_id": "byte_bpe-L32-ui-02",
+      "refusal_correct": true,
+      "refusal_reason": "evidence_cannot_fit: minimal common context with declared evidence needs 30 tokens, but longest continuation (5 tokens) leaves 28 context tokens at max_length=32",
+      "repaired_context": null,
+      "repaired_evidence_spans": [],
+      "tokenizer": "byte_bpe",
+      "verification": null
+    },
+    {
+      "allowed_context_tokens": 28,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "evidence_span_texts": [
+          "witness amber ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet"
+        ]
+      },
+      "fixture_category": "unequal_infeasible",
+      "max_continuation_tokens": 5,
+      "max_length": 32,
+      "minimal_context_tokens": 30,
+      "n_evidence_spans": 1,
+      "plan_feasible": false,
+      "question_id": "byte_bpe-L32-ui-03",
+      "refusal_correct": true,
+      "refusal_reason": "evidence_cannot_fit: minimal common context with declared evidence needs 30 tokens, but longest continuation (5 tokens) leaves 28 context tokens at max_length=32",
+      "repaired_context": null,
+      "repaired_evidence_spans": [],
+      "tokenizer": "byte_bpe",
+      "verification": null
+    },
+    {
+      "allowed_context_tokens": 36,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 40,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "byte_bpe-L40-uf-01",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "byte_bpe",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          38,
+          38,
+          38,
+          36
+        ],
+        "question_id": "byte_bpe-L40-uf-01",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 36,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 40,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "byte_bpe-L40-uf-02",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "byte_bpe",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          39,
+          39,
+          38,
+          36
+        ],
+        "question_id": "byte_bpe-L40-uf-02",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 36,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 40,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "byte_bpe-L40-uf-03",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "byte_bpe",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          40,
+          39,
+          38,
+          36
+        ],
+        "question_id": "byte_bpe-L40-uf-03",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 36,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 40,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "byte_bpe-L40-uf-04",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "byte_bpe",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          38,
+          38,
+          38,
+          36
+        ],
+        "question_id": "byte_bpe-L40-uf-04",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 36,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 40,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "byte_bpe-L40-uf-05",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "byte_bpe",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          39,
+          39,
+          38,
+          36
+        ],
+        "question_id": "byte_bpe-L40-uf-05",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 36,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 40,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "byte_bpe-L40-uf-06",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "byte_bpe",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          40,
+          39,
+          38,
+          36
+        ],
+        "question_id": "byte_bpe-L40-uf-06",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 36,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 40,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "byte_bpe-L40-uf-07",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "byte_bpe",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          38,
+          38,
+          38,
+          36
+        ],
+        "question_id": "byte_bpe-L40-uf-07",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 36,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "evidence_span_texts": [
+          "witness amber meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud"
+        ]
+      },
+      "fixture_category": "unequal_infeasible",
+      "max_continuation_tokens": 5,
+      "max_length": 40,
+      "minimal_context_tokens": 38,
+      "n_evidence_spans": 1,
+      "plan_feasible": false,
+      "question_id": "byte_bpe-L40-ui-01",
+      "refusal_correct": true,
+      "refusal_reason": "evidence_cannot_fit: minimal common context with declared evidence needs 38 tokens, but longest continuation (5 tokens) leaves 36 context tokens at max_length=40",
+      "repaired_context": null,
+      "repaired_evidence_spans": [],
+      "tokenizer": "byte_bpe",
+      "verification": null
+    },
+    {
+      "allowed_context_tokens": 36,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "evidence_span_texts": [
+          "witness amber amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit"
+        ]
+      },
+      "fixture_category": "unequal_infeasible",
+      "max_continuation_tokens": 5,
+      "max_length": 40,
+      "minimal_context_tokens": 38,
+      "n_evidence_spans": 1,
+      "plan_feasible": false,
+      "question_id": "byte_bpe-L40-ui-02",
+      "refusal_correct": true,
+      "refusal_reason": "evidence_cannot_fit: minimal common context with declared evidence needs 38 tokens, but longest continuation (5 tokens) leaves 36 context tokens at max_length=40",
+      "repaired_context": null,
+      "repaired_evidence_spans": [],
+      "tokenizer": "byte_bpe",
+      "verification": null
+    },
+    {
+      "allowed_context_tokens": 36,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "evidence_span_texts": [
+          "witness amber paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west"
+        ]
+      },
+      "fixture_category": "unequal_infeasible",
+      "max_continuation_tokens": 5,
+      "max_length": 40,
+      "minimal_context_tokens": 38,
+      "n_evidence_spans": 1,
+      "plan_feasible": false,
+      "question_id": "byte_bpe-L40-ui-03",
+      "refusal_correct": true,
+      "refusal_reason": "evidence_cannot_fit: minimal common context with declared evidence needs 38 tokens, but longest continuation (5 tokens) leaves 36 context tokens at max_length=40",
+      "repaired_context": null,
+      "repaired_evidence_spans": [],
+      "tokenizer": "byte_bpe",
+      "verification": null
+    },
+    {
+      "allowed_context_tokens": 44,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 48,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "byte_bpe-L48-uf-01",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "byte_bpe",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          46,
+          46,
+          46,
+          44
+        ],
+        "question_id": "byte_bpe-L48-uf-01",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 44,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 48,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "byte_bpe-L48-uf-02",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "byte_bpe",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          47,
+          47,
+          46,
+          44
+        ],
+        "question_id": "byte_bpe-L48-uf-02",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 44,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 48,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "byte_bpe-L48-uf-03",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "byte_bpe",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          48,
+          47,
+          46,
+          44
+        ],
+        "question_id": "byte_bpe-L48-uf-03",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 44,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 48,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "byte_bpe-L48-uf-04",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "byte_bpe",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          46,
+          46,
+          46,
+          44
+        ],
+        "question_id": "byte_bpe-L48-uf-04",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 44,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 48,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "byte_bpe-L48-uf-05",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "byte_bpe",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          47,
+          47,
+          46,
+          44
+        ],
+        "question_id": "byte_bpe-L48-uf-05",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 44,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 48,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "byte_bpe-L48-uf-06",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "byte_bpe",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          48,
+          47,
+          46,
+          44
+        ],
+        "question_id": "byte_bpe-L48-uf-06",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 44,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "evidence_span_texts": [
+          "witness amber east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor"
+        ]
+      },
+      "fixture_category": "unequal_infeasible",
+      "max_continuation_tokens": 5,
+      "max_length": 48,
+      "minimal_context_tokens": 46,
+      "n_evidence_spans": 1,
+      "plan_feasible": false,
+      "question_id": "byte_bpe-L48-ui-01",
+      "refusal_correct": true,
+      "refusal_reason": "evidence_cannot_fit: minimal common context with declared evidence needs 46 tokens, but longest continuation (5 tokens) leaves 44 context tokens at max_length=48",
+      "repaired_context": null,
+      "repaired_evidence_spans": [],
+      "tokenizer": "byte_bpe",
+      "verification": null
+    },
+    {
+      "allowed_context_tokens": 44,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "evidence_span_texts": [
+          "witness amber lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east"
+        ]
+      },
+      "fixture_category": "unequal_infeasible",
+      "max_continuation_tokens": 5,
+      "max_length": 48,
+      "minimal_context_tokens": 46,
+      "n_evidence_spans": 1,
+      "plan_feasible": false,
+      "question_id": "byte_bpe-L48-ui-02",
+      "refusal_correct": true,
+      "refusal_reason": "evidence_cannot_fit: minimal common context with declared evidence needs 46 tokens, but longest continuation (5 tokens) leaves 44 context tokens at max_length=48",
+      "repaired_context": null,
+      "repaired_evidence_spans": [],
+      "tokenizer": "byte_bpe",
+      "verification": null
+    },
+    {
+      "allowed_context_tokens": 44,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "evidence_span_texts": [
+          "witness amber north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem"
+        ]
+      },
+      "fixture_category": "unequal_infeasible",
+      "max_continuation_tokens": 5,
+      "max_length": 48,
+      "minimal_context_tokens": 46,
+      "n_evidence_spans": 1,
+      "plan_feasible": false,
+      "question_id": "byte_bpe-L48-ui-03",
+      "refusal_correct": true,
+      "refusal_reason": "evidence_cannot_fit: minimal common context with declared evidence needs 46 tokens, but longest continuation (5 tokens) leaves 44 context tokens at max_length=48",
+      "repaired_context": null,
+      "repaired_evidence_spans": [],
+      "tokenizer": "byte_bpe",
+      "verification": null
+    },
+    {
+      "allowed_context_tokens": 44,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "evidence_span_texts": [
+          "witness amber cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north"
+        ]
+      },
+      "fixture_category": "unequal_infeasible",
+      "max_continuation_tokens": 5,
+      "max_length": 48,
+      "minimal_context_tokens": 46,
+      "n_evidence_spans": 1,
+      "plan_feasible": false,
+      "question_id": "byte_bpe-L48-ui-04",
+      "refusal_correct": true,
+      "refusal_reason": "evidence_cannot_fit: minimal common context with declared evidence needs 46 tokens, but longest continuation (5 tokens) leaves 44 context tokens at max_length=48",
+      "repaired_context": null,
+      "repaired_evidence_spans": [],
+      "tokenizer": "byte_bpe",
+      "verification": null
+    },
+    {
+      "allowed_context_tokens": 28,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 32,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "wordlevel-L32-uf-01",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "wordlevel",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          30,
+          30,
+          30,
+          28
+        ],
+        "question_id": "wordlevel-L32-uf-01",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 28,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 32,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "wordlevel-L32-uf-02",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "wordlevel",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          31,
+          31,
+          30,
+          28
+        ],
+        "question_id": "wordlevel-L32-uf-02",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 28,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 32,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "wordlevel-L32-uf-03",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "wordlevel",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          32,
+          31,
+          30,
+          28
+        ],
+        "question_id": "wordlevel-L32-uf-03",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 28,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 32,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "wordlevel-L32-uf-04",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "wordlevel",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          30,
+          30,
+          30,
+          28
+        ],
+        "question_id": "wordlevel-L32-uf-04",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 28,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 32,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "wordlevel-L32-uf-05",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "wordlevel",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          31,
+          31,
+          30,
+          28
+        ],
+        "question_id": "wordlevel-L32-uf-05",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 28,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 32,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "wordlevel-L32-uf-06",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "wordlevel",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          32,
+          31,
+          30,
+          28
+        ],
+        "question_id": "wordlevel-L32-uf-06",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 28,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 32,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "wordlevel-L32-uf-07",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "wordlevel",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          30,
+          30,
+          30,
+          28
+        ],
+        "question_id": "wordlevel-L32-uf-07",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 28,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "evidence_span_texts": [
+          "witness amber sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south"
+        ]
+      },
+      "fixture_category": "unequal_infeasible",
+      "max_continuation_tokens": 5,
+      "max_length": 32,
+      "minimal_context_tokens": 30,
+      "n_evidence_spans": 1,
+      "plan_feasible": false,
+      "question_id": "wordlevel-L32-ui-01",
+      "refusal_correct": true,
+      "refusal_reason": "evidence_cannot_fit: minimal common context with declared evidence needs 30 tokens, but longest continuation (5 tokens) leaves 28 context tokens at max_length=32",
+      "repaired_context": null,
+      "repaired_evidence_spans": [],
+      "tokenizer": "wordlevel",
+      "verification": null
+    },
+    {
+      "allowed_context_tokens": 28,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "evidence_span_texts": [
+          "witness amber west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow"
+        ]
+      },
+      "fixture_category": "unequal_infeasible",
+      "max_continuation_tokens": 5,
+      "max_length": 32,
+      "minimal_context_tokens": 30,
+      "n_evidence_spans": 1,
+      "plan_feasible": false,
+      "question_id": "wordlevel-L32-ui-02",
+      "refusal_correct": true,
+      "refusal_reason": "evidence_cannot_fit: minimal common context with declared evidence needs 30 tokens, but longest continuation (5 tokens) leaves 28 context tokens at max_length=32",
+      "repaired_context": null,
+      "repaired_evidence_spans": [],
+      "tokenizer": "wordlevel",
+      "verification": null
+    },
+    {
+      "allowed_context_tokens": 28,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "evidence_span_texts": [
+          "witness amber ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet"
+        ]
+      },
+      "fixture_category": "unequal_infeasible",
+      "max_continuation_tokens": 5,
+      "max_length": 32,
+      "minimal_context_tokens": 30,
+      "n_evidence_spans": 1,
+      "plan_feasible": false,
+      "question_id": "wordlevel-L32-ui-03",
+      "refusal_correct": true,
+      "refusal_reason": "evidence_cannot_fit: minimal common context with declared evidence needs 30 tokens, but longest continuation (5 tokens) leaves 28 context tokens at max_length=32",
+      "repaired_context": null,
+      "repaired_evidence_spans": [],
+      "tokenizer": "wordlevel",
+      "verification": null
+    },
+    {
+      "allowed_context_tokens": 36,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 40,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "wordlevel-L40-uf-01",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "wordlevel",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          38,
+          38,
+          38,
+          36
+        ],
+        "question_id": "wordlevel-L40-uf-01",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 36,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 40,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "wordlevel-L40-uf-02",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "wordlevel",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          39,
+          39,
+          38,
+          36
+        ],
+        "question_id": "wordlevel-L40-uf-02",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 36,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 40,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "wordlevel-L40-uf-03",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "wordlevel",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          40,
+          39,
+          38,
+          36
+        ],
+        "question_id": "wordlevel-L40-uf-03",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 36,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 40,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "wordlevel-L40-uf-04",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "wordlevel",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          38,
+          38,
+          38,
+          36
+        ],
+        "question_id": "wordlevel-L40-uf-04",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 36,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 40,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "wordlevel-L40-uf-05",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "wordlevel",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          39,
+          39,
+          38,
+          36
+        ],
+        "question_id": "wordlevel-L40-uf-05",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 36,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 40,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "wordlevel-L40-uf-06",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "wordlevel",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          40,
+          39,
+          38,
+          36
+        ],
+        "question_id": "wordlevel-L40-uf-06",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 36,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 40,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "wordlevel-L40-uf-07",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "wordlevel",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          38,
+          38,
+          38,
+          36
+        ],
+        "question_id": "wordlevel-L40-uf-07",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 36,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "evidence_span_texts": [
+          "witness amber meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud"
+        ]
+      },
+      "fixture_category": "unequal_infeasible",
+      "max_continuation_tokens": 5,
+      "max_length": 40,
+      "minimal_context_tokens": 38,
+      "n_evidence_spans": 1,
+      "plan_feasible": false,
+      "question_id": "wordlevel-L40-ui-01",
+      "refusal_correct": true,
+      "refusal_reason": "evidence_cannot_fit: minimal common context with declared evidence needs 38 tokens, but longest continuation (5 tokens) leaves 36 context tokens at max_length=40",
+      "repaired_context": null,
+      "repaired_evidence_spans": [],
+      "tokenizer": "wordlevel",
+      "verification": null
+    },
+    {
+      "allowed_context_tokens": 36,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "evidence_span_texts": [
+          "witness amber amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit"
+        ]
+      },
+      "fixture_category": "unequal_infeasible",
+      "max_continuation_tokens": 5,
+      "max_length": 40,
+      "minimal_context_tokens": 38,
+      "n_evidence_spans": 1,
+      "plan_feasible": false,
+      "question_id": "wordlevel-L40-ui-02",
+      "refusal_correct": true,
+      "refusal_reason": "evidence_cannot_fit: minimal common context with declared evidence needs 38 tokens, but longest continuation (5 tokens) leaves 36 context tokens at max_length=40",
+      "repaired_context": null,
+      "repaired_evidence_spans": [],
+      "tokenizer": "wordlevel",
+      "verification": null
+    },
+    {
+      "allowed_context_tokens": 36,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "evidence_span_texts": [
+          "witness amber paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west"
+        ]
+      },
+      "fixture_category": "unequal_infeasible",
+      "max_continuation_tokens": 5,
+      "max_length": 40,
+      "minimal_context_tokens": 38,
+      "n_evidence_spans": 1,
+      "plan_feasible": false,
+      "question_id": "wordlevel-L40-ui-03",
+      "refusal_correct": true,
+      "refusal_reason": "evidence_cannot_fit: minimal common context with declared evidence needs 38 tokens, but longest continuation (5 tokens) leaves 36 context tokens at max_length=40",
+      "repaired_context": null,
+      "repaired_evidence_spans": [],
+      "tokenizer": "wordlevel",
+      "verification": null
+    },
+    {
+      "allowed_context_tokens": 44,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 48,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "wordlevel-L48-uf-01",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "wordlevel",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          46,
+          46,
+          46,
+          44
+        ],
+        "question_id": "wordlevel-L48-uf-01",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 44,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 48,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "wordlevel-L48-uf-02",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "wordlevel",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          47,
+          47,
+          46,
+          44
+        ],
+        "question_id": "wordlevel-L48-uf-02",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 44,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 48,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "wordlevel-L48-uf-03",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "wordlevel",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          48,
+          47,
+          46,
+          44
+        ],
+        "question_id": "wordlevel-L48-uf-03",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 44,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 48,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "wordlevel-L48-uf-04",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "wordlevel",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          46,
+          46,
+          46,
+          44
+        ],
+        "question_id": "wordlevel-L48-uf-04",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 44,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 48,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "wordlevel-L48-uf-05",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "wordlevel",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          47,
+          47,
+          46,
+          44
+        ],
+        "question_id": "wordlevel-L48-uf-05",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 44,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ]
+      },
+      "fixture_category": "unequal_feasible",
+      "max_continuation_tokens": 5,
+      "max_length": 48,
+      "minimal_context_tokens": 2,
+      "n_evidence_spans": 1,
+      "plan_feasible": true,
+      "question_id": "wordlevel-L48-uf-06",
+      "refusal_reason": null,
+      "repaired_context": "witness amber ",
+      "repaired_evidence_spans": [
+        {
+          "end": 13,
+          "start": 0,
+          "text": "witness amber"
+        }
+      ],
+      "tokenizer": "wordlevel",
+      "verification": {
+        "changed_choices": [],
+        "continuation_ids_unchanged": true,
+        "evidence_retained": true,
+        "full_repaired_context_retained": true,
+        "identical_retained_context": true,
+        "oracle_match_repaired": true,
+        "original_retained_lengths": [
+          48,
+          47,
+          46,
+          44
+        ],
+        "question_id": "wordlevel-L48-uf-06",
+        "retained_context_lengths": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "verified": true
+      }
+    },
+    {
+      "allowed_context_tokens": 44,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "evidence_span_texts": [
+          "witness amber east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor"
+        ]
+      },
+      "fixture_category": "unequal_infeasible",
+      "max_continuation_tokens": 5,
+      "max_length": 48,
+      "minimal_context_tokens": 46,
+      "n_evidence_spans": 1,
+      "plan_feasible": false,
+      "question_id": "wordlevel-L48-ui-01",
+      "refusal_correct": true,
+      "refusal_reason": "evidence_cannot_fit: minimal common context with declared evidence needs 46 tokens, but longest continuation (5 tokens) leaves 44 context tokens at max_length=48",
+      "repaired_context": null,
+      "repaired_evidence_spans": [],
+      "tokenizer": "wordlevel",
+      "verification": null
+    },
+    {
+      "allowed_context_tokens": 44,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "evidence_span_texts": [
+          "witness amber lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east"
+        ]
+      },
+      "fixture_category": "unequal_infeasible",
+      "max_continuation_tokens": 5,
+      "max_length": 48,
+      "minimal_context_tokens": 46,
+      "n_evidence_spans": 1,
+      "plan_feasible": false,
+      "question_id": "wordlevel-L48-ui-02",
+      "refusal_correct": true,
+      "refusal_reason": "evidence_cannot_fit: minimal common context with declared evidence needs 46 tokens, but longest continuation (5 tokens) leaves 44 context tokens at max_length=48",
+      "repaired_context": null,
+      "repaired_evidence_spans": [],
+      "tokenizer": "wordlevel",
+      "verification": null
+    },
+    {
+      "allowed_context_tokens": 44,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "evidence_span_texts": [
+          "witness amber north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem"
+        ]
+      },
+      "fixture_category": "unequal_infeasible",
+      "max_continuation_tokens": 5,
+      "max_length": 48,
+      "minimal_context_tokens": 46,
+      "n_evidence_spans": 1,
+      "plan_feasible": false,
+      "question_id": "wordlevel-L48-ui-03",
+      "refusal_correct": true,
+      "refusal_reason": "evidence_cannot_fit: minimal common context with declared evidence needs 46 tokens, but longest continuation (5 tokens) leaves 44 context tokens at max_length=48",
+      "repaired_context": null,
+      "repaired_evidence_spans": [],
+      "tokenizer": "wordlevel",
+      "verification": null
+    },
+    {
+      "allowed_context_tokens": 44,
+      "details": {
+        "continuation_token_lengths": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "evidence_span_texts": [
+          "witness amber cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north south east west paper cloud meadow lorem ipsum dolor sit amet north"
+        ]
+      },
+      "fixture_category": "unequal_infeasible",
+      "max_continuation_tokens": 5,
+      "max_length": 48,
+      "minimal_context_tokens": 46,
+      "n_evidence_spans": 1,
+      "plan_feasible": false,
+      "question_id": "wordlevel-L48-ui-04",
+      "refusal_correct": true,
+      "refusal_reason": "evidence_cannot_fit: minimal common context with declared evidence needs 46 tokens, but longest continuation (5 tokens) leaves 44 context tokens at max_length=48",
+      "repaired_context": null,
+      "repaired_evidence_spans": [],
+      "tokenizer": "wordlevel",
+      "verification": null
+    }
+  ],
+  "policy": "Build minimal common context from declared evidence spans joined by single spaces, preserving original trailing whitespace; refuse explicitly if minimal context tokens exceed max_length - longest_continuation_tokens + 1 (causal shift).",
+  "question_id": null
+}
